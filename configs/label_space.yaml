@@ -1,0 +1,9 @@
+prefix: "garment++"
+style: [elegant, casual, streetwear]
+garment: [kimono, qipao, sailor uniform, hoodie, trench coat]
+cut: [A-line, bodycon, oversized, cropped]
+sleeves: [long sleeves, sleeveless, puff sleeves]
+length: [mini, midi, maxi]
+material: [silk, satin, chiffon, denim, leather]
+pattern: [floral, plaid, stripes, embroidery]
+negatives: [no logo, no text]

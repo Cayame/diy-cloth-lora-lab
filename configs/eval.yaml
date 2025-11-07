@@ -1,0 +1,7 @@
+model: "runwayml/stable-diffusion-v1-5"
+lora: "outputs/lora/sd15_cloth"
+steps: 30
+guidance: 7.0
+seeds: [42, 123, 777]
+prompts_file: "src/eval/prompt_matrix.txt"
+outdir: "outputs/eval/sd15_lora"

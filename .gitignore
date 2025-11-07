@@ -1,0 +1,16 @@
+# python
+__pycache__/
+*.pyc
+.venv/
+
+# outputs & datasets (keep structure, ignore heavy files)
+outputs/
+!outputs/.keep
+
+data/images/
+!data/.keep
+
+# OS/editor
+.DS_Store
+.idea/
+.vscode/

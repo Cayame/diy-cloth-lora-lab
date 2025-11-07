@@ -1,0 +1,14 @@
+torch>=2.3
+torchvision
+transformers>=4.41
+accelerate>=0.31
+diffusers>=0.31
+peft>=0.10
+safetensors>=0.4
+xformers
+pillow
+pyyaml
+numpy
+pandas
+opencv-python
+imagehash

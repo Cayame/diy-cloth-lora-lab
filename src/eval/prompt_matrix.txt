@@ -1,0 +1,12 @@
+# Edit these to match your label_space; 30–50 lines recommended
+# SD1.5 example hybrids
+
+garment++ kimono, silk, floral, long sleeves, maxi, elegant, full body
+
+garment++ qipao, satin, embroidery, sleeveless, midi, elegant, full body
+
+garment++ sailor uniform, pleated skirt, stripes, bow tie, mini, casual
+
+garment++ hoodie, denim, zipper, oversized, cropped, streetwear
+
+garment++ trench coat, leather, double-breasted, maxi, elegant

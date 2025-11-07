@@ -1,0 +1,16 @@
+base_model: "runwayml/stable-diffusion-v1-5"
+resolution: 768
+rank: 32
+lora_alpha: 16
+learning_rate: 1.0e-4
+text_encoder_lr: null
+train_steps: 6000
+train_batch_size: 1
+grad_accum: 8
+scheduler: cosine
+warmup_steps: 200
+mixed_precision: fp16
+seed: 42
+train_data_dir: data/images
+caption_column: text
+output_dir: outputs/lora/sd15_cloth
